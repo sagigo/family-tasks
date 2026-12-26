@@ -33,6 +33,13 @@ because it is a working document for the owner and Claude.
   soft colour per person.
 - Must work well on phones.
 
+### Lock (view only)
+- A small lock button at the top switches between two modes: locked (view
+  only) and open (editing). It protects the lists from small children who
+  press things by mistake.
+- While locked, nothing can be added, edited, ticked, deleted or restored,
+  in the tasks or in the shopping list. Looking around still works.
+
 ### Shopping list
 - A separate tab with one shopping list. Items are not assigned to anyone.
 - A ticked item is crossed out, then deleted automatically after 2 days.
@@ -51,11 +58,26 @@ because it is a working document for the owner and Claude.
 
 - Deleted tasks can be restored for 2 days, because assistants delete
   without asking.
+- Locking takes one tap. Unlocking needs a press of about a second, so a
+  child's tap doesn't open it.
+- The lock belongs to the device: each phone remembers its own state, and
+  locking one phone doesn't lock the others or the AI assistants.
+- While locked, the link to the family list is hidden.
 - When a person is removed, their tasks move to "Everyone".
 - Assistants can manage the shopping list as well as the tasks.
 - A shopping item is a single line of text, such as "milk x2".
 - Times are Israel time.
 - On a phone all blocks start open, and a tap on a name closes its block.
+
+## Open for discussion
+
+- Whether the "Instructions for AI assistants" page is the best way to teach
+  the assistants. The owner wants to discuss it before it's built.
+
+## Mockup
+
+- Hebrew mockup of all the screens (private to the owner):
+  https://claude.ai/artifact/RzzasUY2B9nQocYCLGsm9N
 
 ## Not in the first version
 
