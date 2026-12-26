@@ -11,6 +11,9 @@ because it is a working document for the owner and Claude.
 - Everyone sees exactly the same page. There is no "my tasks", and the
   system does not record who added or completed a task.
 - Family members exist only as names that tasks are assigned to.
+- The family list (names and colours) is never hard-coded. It's saved with
+  the tasks, and anyone in the family can add, rename, recolour or remove a
+  person on the page. Assistants can do the same through links.
 - One secret key for the whole family.
 
 ### Tasks
@@ -48,7 +51,7 @@ because it is a working document for the owner and Claude.
 
 - Deleted tasks can be restored for 2 days, because assistants delete
   without asking.
-- The family list (names and colours) is managed on the page itself.
+- When a person is removed, their tasks move to "Everyone".
 - Assistants can manage the shopping list as well as the tasks.
 - A shopping item is a single line of text, such as "milk x2".
 - Times are Israel time.
