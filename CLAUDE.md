@@ -9,16 +9,16 @@
 - Requirements are broken down together, one step at a time. Build only the
   step that was agreed; don't run ahead.
 
-## What the system does (requirements as given)
+## What the system does
 
-- One shared family task list. A task has a title, who it's assigned to, an
-  optional due date and time, and whether it's done.
-- Anyone in the family can add, edit, complete and delete tasks.
-- A simple, clean web page shows the tasks: easy to see what's due soon and
-  who owns what, with the basic actions, and works well on phones.
-- Any AI assistant (Claude, Instinct, Dot, others) manages tasks just by
-  opening a web link. The link carries the action, its details and the
-  secret key, and returns a simple result. No MCP or plugins.
+The agreed requirements are in [REQUIREMENTS.md](REQUIREMENTS.md). Read it
+before designing or building anything, and update it when the owner decides
+something new. In short:
+
+- One shared family task list and one shopping list, on a web page that
+  works well on phones. One shared user, with no personal accounts.
+- Any AI assistant manages both just by opening web links. No MCP or
+  plugins.
 - **Everything users see is in Hebrew**: the page, API replies and errors,
   help text, and the instructions given to assistants.
 
@@ -36,7 +36,9 @@
 - **API:** one Supabase Edge Function (TypeScript on Deno) with JWT checks
   turned off. It checks the family key, stored as an Edge Function secret.
   Both the page and the assistants use it: GET requests with query
-  parameters, short plain-text replies, JSON when asked.
+  parameters, short plain-text replies, JSON when asked. It also serves the
+  assistant instructions as plain text, because many assistants can't read
+  a page that is built by JavaScript.
 - **Web page:** static HTML, CSS and JavaScript with no build step, served
   by GitHub Pages. Each device asks for the key once and keeps it in
   `localStorage`.
