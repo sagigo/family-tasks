@@ -53,6 +53,9 @@ because it is a working document for the owner and Claude.
   reads the full instructions itself.
 - Assistants act right away without asking first, including when deleting,
   and then say what they did.
+- An assistant can leave a comment through a link when it runs into any
+  issue. The owner will often ask Claude to check the comments, to improve
+  the next version.
 
 ## Assumed by Claude, not confirmed by the owner
 
@@ -66,6 +69,14 @@ because it is a working document for the owner and Claude.
 - When a person is removed, their tasks move to "Everyone".
 - Assistants can manage the shopping list as well as the tasks.
 - A shopping item is a single line of text, such as "milk x2".
+- The comment link is `action=feedback` with `text` (what went wrong, was
+  unclear or is missing) and an optional `from` (the assistant's name). The
+  time is saved too.
+- The instructions ask for a comment only when there's an issue, without
+  asking the family first, and without private family details.
+- Comments are not shown on the family page. Claude reads them in Supabase
+  when the owner asks, and marks each one as handled once it's dealt with,
+  so the next check shows only new ones.
 - Times are Israel time.
 - On a phone all blocks start open, and a tap on a name closes its block.
 
