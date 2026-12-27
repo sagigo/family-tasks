@@ -53,9 +53,10 @@ because it is a working document for the owner and Claude.
   reads the full instructions itself.
 - Assistants act right away without asking first, including when deleting,
   and then say what they did.
-- An assistant can leave a comment through a link when it runs into any
-  issue. The owner will often ask Claude to check the comments, to improve
-  the next version.
+- When an assistant runs into any issue, it saves a comment directly in the
+  database by opening a link. It doesn't rely on the owner to pass it on.
+  This option must stand out on the instructions page. The owner will often
+  ask Claude to check the comments, to improve the next version.
 
 ## Assumed by Claude, not confirmed by the owner
 
