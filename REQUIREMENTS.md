@@ -73,6 +73,11 @@ because it is a working document for the owner and Claude.
 
 - Whether the "Instructions for AI assistants" page is the best way to teach
   the assistants. The owner wants to discuss it before it's built.
+  A trial is running to see what each assistant can really do. The direction
+  being tested: the copied message itself carries the key, the main rules and
+  example links; the full instructions are a short plain-text page; and every
+  answer includes ready-made links for each task, because some assistants
+  can't open a link they wrote themselves.
 
 ## Mockup
 

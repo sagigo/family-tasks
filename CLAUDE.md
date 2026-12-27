@@ -77,3 +77,19 @@ something new. In short:
 - A cloud session's network may block `<project-ref>.supabase.co`. Testing
   the live API from the container then needs that host allowed for the
   environment.
+
+## Trial in progress: must be cleaned up before the real build
+
+The Supabase project `family-tasks` (Frankfurt, the owner's last free slot)
+is meant for the real system. It currently holds a trial with made-up data
+that checks which AI assistants can work by opening links. The owner is
+counting on Claude to remove it. Before building the real system:
+
+- Drop the tables `trial_log`, `trial_tasks` and `trial_keys` with a
+  migration (the keys also stop working by themselves on 10 January 2027).
+- Remove the Edge Function `trial`. If no tool can delete it, deploy a stub
+  over it that does nothing, and tell the owner where to click to delete it
+  in the Supabase dashboard.
+- Check that nothing named `trial` is left, then delete this section.
+
+The owner's other Supabase project is unrelated. Never touch it.
