@@ -78,18 +78,15 @@ something new. In short:
   the live API from the container then needs that host allowed for the
   environment.
 
-## Trial in progress: must be cleaned up before the real build
+## Supabase project
 
-The Supabase project `family-tasks` (Frankfurt, the owner's last free slot)
-is meant for the real system. It currently holds a trial with made-up data
-that checks which AI assistants can work by opening links. The owner is
-counting on Claude to remove it. Before building the real system:
-
-- Drop the tables `trial_log`, `trial_tasks` and `trial_keys` with a
-  migration (the keys also stop working by themselves on 10 January 2027).
-- Remove the Edge Function `trial`. If no tool can delete it, deploy a stub
-  over it that does nothing, and tell the owner where to click to delete it
-  in the Supabase dashboard.
-- Check that nothing named `trial` is left, then delete this section.
-
-The owner's other Supabase project is unrelated. Never touch it.
+- The real system goes in the project `family-tasks` (Frankfurt), the
+  owner's last free slot. The owner's other project is unrelated. Never
+  touch it.
+- An assistant trial ran there on 27 December 2026 and its tables were
+  dropped. The Edge Function `trial` was replaced by a stub that does
+  nothing. No available tool can delete a function, so the owner deletes it
+  in the dashboard. Remove this note once it's gone.
+- Supabase rejects a link with raw, unencoded Hebrew bytes (HTTP 400) before
+  it reaches the function. Browsers and most HTTP clients encode it
+  themselves.

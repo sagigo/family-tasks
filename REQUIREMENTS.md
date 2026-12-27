@@ -69,15 +69,32 @@ because it is a working document for the owner and Claude.
 - Times are Israel time.
 - On a phone all blocks start open, and a tap on a name closes its block.
 
-## Open for discussion
+## Proposed after the assistant trial, waiting for the owner's OK
 
-- Whether the "Instructions for AI assistants" page is the best way to teach
-  the assistants. The owner wants to discuss it before it's built.
-  A trial is running to see what each assistant can really do. The direction
-  being tested: the copied message itself carries the key, the main rules and
-  example links; the full instructions are a short plain-text page; and every
-  answer includes ready-made links for each task, because some assistants
-  can't open a link they wrote themselves.
+On 27 December 2026 Claude Duet and Instinct were each given one message and
+five steps on a made-up list: show it, complete, delete, add and edit a
+task. Both did all five without help, including opening links they wrote
+themselves. Dot and the regular Claude chat were not tested. So the
+instructions page stays, with these changes:
+
+- The copied message carries more than one link: the family's permission to
+  act without asking, the list link, the instructions link and one example.
+  Duet acted without asking because the owner's message allowed it, not
+  because the page did.
+- The copied message has only links that change nothing when opened, because
+  chat apps open links by themselves to show a preview. WhatsApp did so in
+  the trial, with a normal GET request.
+- Known preview programs (recognised by their user agent) can open an action
+  link, but the action isn't carried out. Unknown ones may still get
+  through, so restoring deleted tasks is the safety net.
+- The full instructions are plain text served by the API, with a complete
+  example for adding and for editing, one single way to write a space, and
+  what happens when a name isn't on the family list.
+- A reply to a change says exactly what changed and shows only that task,
+  with a link to the full list. It doesn't repeat the whole list.
+- The list keeps ready-made links for each task. The changing number at
+  their end only stops an assistant from reusing an old saved copy, and the
+  instructions say so.
 
 ## Mockup
 
