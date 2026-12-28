@@ -287,7 +287,7 @@ const CHANGES: Record<string, (c: Ctx) => Promise<Result>> = {
     const free = Object.keys(COLORS).find((color) => !c.people.some((x) => x.color === color));
     const color = c.p.get('color') ? readColor(c.p) : free ?? Object.keys(COLORS)[c.people.length % Object.keys(COLORS).length];
     await must(db.from('people').insert({ name, color }));
-    return { ok: true, message: `${name} נוסף לרשימת המשפחה, בצבע ${COLORS[color]}.`, more: [`כל המשפחה: ${c.link('people')}`] };
+    return { ok: true, message: `השם ${name} נוסף לרשימת המשפחה, בצבע ${COLORS[color]}.`, more: [`כל המשפחה: ${c.link('people')}`] };
   },
 
   async edit_person(c) {
@@ -307,7 +307,7 @@ const CHANGES: Record<string, (c: Ctx) => Promise<Result>> = {
     const person = findPerson(c.people, text(c.p, 'name', 'שם', 40));
     if (!person) throw new Refused(`את "${EVERYONE}" אי אפשר להסיר.`);
     await must(db.from('people').delete().eq('id', person.id));
-    return { ok: true, message: `${person.name} הוסר מרשימת המשפחה, והמשימות שלו עברו ל"${EVERYONE}".`, more: [`כל המשפחה: ${c.link('people')}`] };
+    return { ok: true, message: `השם ${person.name} הוסר מרשימת המשפחה, והמשימות עברו ל"${EVERYONE}".`, more: [`כל המשפחה: ${c.link('people')}`] };
   },
 
   async feedback(c) {

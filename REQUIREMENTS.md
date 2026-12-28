@@ -49,7 +49,8 @@ because it is a working document for the owner and Claude.
 - The main page links to an "Instructions for AI assistants" page, with
   detailed usage of the links and general guidelines.
 - To connect an assistant, a "Copy" button on that page gives a short
-  message with one link and the family key. The assistant opens the link and
+  message with the family key: the permission to act without asking, links
+  to the instructions and to both lists, and one example. The assistant
   reads the full instructions itself.
 - Assistants act right away without asking first, including when deleting,
   and then say what they did.
@@ -80,8 +81,16 @@ because it is a working document for the owner and Claude.
   so the next check shows only new ones.
 - Times are Israel time.
 - On a phone all blocks start open, and a tap on a name closes its block.
+- The family list starts empty, and the page invites adding the first name.
+- To connect another phone, the family page has a "Copy link" button. The
+  link holds the key, and the phone remembers it after opening it once.
+- An open page checks for changes every minute, and whenever it's opened
+  again.
+- The same task added twice within two minutes, or an item that's already
+  on the shopping list, is not added again.
+- A deleted shopping item is gone. Only tasks can be restored.
 
-## Proposed after the assistant trial, waiting for the owner's OK
+## Agreed after the assistant trial
 
 On 27 December 2026 Claude Duet and Instinct were each given one message and
 five steps on a made-up list: show it, complete, delete, add and edit a
