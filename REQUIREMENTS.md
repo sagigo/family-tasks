@@ -48,10 +48,21 @@ because it is a working document for the owner and Claude.
 - An assistant works only by opening web links. No MCP or plugins.
 - The main page links to an "Instructions for AI assistants" page, with
   detailed usage of the links and general guidelines.
-- To connect an assistant, a "Copy" button on that page gives a short
-  message with the family key: the permission to act without asking, links
-  to the instructions and to both lists, and one example. The assistant
-  reads the full instructions itself.
+- To connect an assistant, that page has two messages, each with its own
+  "Copy" button. Both hold the family key, the permission to act without
+  asking, links to the instructions and to both lists, and one example. The
+  assistant reads the full instructions itself.
+  - **General assistant**, which also does other things: the word "family"
+    (the family list, family tasks, family shopping) means this system.
+    Without that word it stays out, unless the chat makes it clear. When in
+    doubt, it asks.
+  - **Dedicated assistant**: from now on, unless told otherwise, this is its
+    only job. It works out from a short sentence what to do: "we're out of
+    milk" goes to the shopping list, "need to book a dentist for the kids"
+    becomes a task for everyone. The message stresses taking initiative. If
+    it's unclear whether something is a task or shopping, it picks the
+    likely one, does it and says so. Related ideas are only suggested, and
+    added if the family agrees.
 - Assistants act right away without asking first, including when deleting,
   and then say what they did.
 - They ask first in only two cases:

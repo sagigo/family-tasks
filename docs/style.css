@@ -138,6 +138,8 @@ footer a { display: flex; align-items: center; min-height: 44px; font-weight: 50
 .part ul.dots { list-style: disc; padding-inline-start: 22px; display: flex; flex-direction: column; gap: 8px; }
 .code { direction: ltr; text-align: left; padding: 12px 14px; border-radius: 12px; background: #EEF1F5; font: 14px/1.5 Consolas, 'Courier New', monospace; overflow-wrap: anywhere; }
 .important .code { background: var(--card); }
+.choice { padding-top: 16px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; }
+.choice h3 { font-size: 17px; font-weight: 600; }
 .message { padding: 14px; border-radius: 12px; background: #EEF1F5; white-space: pre-line; overflow-wrap: anywhere; font-size: 15px; max-height: 260px; overflow-y: auto; }
 .actions h3 { padding: 12px 18px; background: #E6EAEF; font-size: 17px; font-weight: 600; }
 .actions li { padding: 12px 18px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; }
