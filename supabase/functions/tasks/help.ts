@@ -16,6 +16,7 @@ export function buildHelp(api: string, key: string, names: string[], today: stri
     message: [
       'המשימות והקניות של המשפחה שלנו מנוהלות דרך קישורים. פעולה מתבצעת כשפותחים את הקישור שלה.',
       'מותר לבצע כל פעולה שאבקש, כולל מחיקה, בלי לבקש ממני אישור. אחר כך צריך לספר לי בקצרה מה נעשה.',
+      'רק במקרה אחד צריך לשאול אותי קודם: כשמשימה חדשה נראית כמו משימה שכבר נמצאת ברשימה.',
       '',
       'לפני הפעולה הראשונה צריך לפתוח ולקרוא את ההוראות המלאות:',
       link('action=help'),
@@ -36,7 +37,8 @@ export function buildHelp(api: string, key: string, names: string[], today: stri
     base: link(''),
 
     rules: [
-      'לפעול מיד, בלי לבקש אישור, גם במחיקה. אחר כך לספר בקצרה מה נעשה.',
+      'לפעול מיד, בלי לבקש אישור, גם במחיקה. אחר כך לספר בקצרה מה נעשה. רק כשמשימה חדשה נראית כפולה שואלים קודם.',
+      'לפני הוספת משימה, לפתוח את רשימת המשימות ולבדוק אם כבר יש בה משימה כזאת. אם נראה שכן, לא להוסיף עדיין: לספר איזו משימה כבר קיימת, ולשאול אם לוותר על החדשה או שיש בה משהו מיוחד.',
       'לפני שינוי של משימה קיימת, לפתוח את רשימת המשימות ולמצוא בה את מספר המשימה.',
       'אם לא נאמר למי המשימה, היא של "כולם".',
       'תאריכים ושעות הם לפי שעון ישראל.',
@@ -71,7 +73,7 @@ export function buildHelp(api: string, key: string, names: string[], today: stri
     groups: [
       { name: 'משימות', items: [
         { what: 'הצגת המשימות', links: ['action=tasks', 'action=tasks&who=…'], more: 'הקישור השני מציג רק את המשימות של אדם אחד.' },
-        { what: 'הוספת משימה', links: ['action=add_task&title=…&who=…&due=…&note=…'], more: 'רק title הוא חובה.' },
+        { what: 'הוספת משימה', links: ['action=add_task&title=…&who=…&due=…&note=…'], more: 'רק title הוא חובה. קודם בודקים שאין כבר משימה כזאת ברשימה.' },
         { what: 'שינוי משימה', links: ['action=edit_task&id=12&due=…'], more: 'כותבים רק את מה שמשתנה: title, who, due או note. due=none מוחק את התאריך, ו-note=none מוחק את ההערה.' },
         { what: 'סימון כבוצעה, או ביטול הסימון', links: ['action=done_task&id=12', 'action=undo_task&id=12'], more: '' },
         { what: 'מחיקה, או שחזור במשך יומיים', links: ['action=delete_task&id=12', 'action=restore_task&id=12'], more: '' },

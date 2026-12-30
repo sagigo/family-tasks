@@ -54,6 +54,10 @@ because it is a working document for the owner and Claude.
   reads the full instructions itself.
 - Assistants act right away without asking first, including when deleting,
   and then say what they did.
+- The one exception: before adding a task, the assistant checks whether it
+  is already on the list. If it looks like a duplicate, it says which task
+  exists and asks whether to skip the new one, or whether there's something
+  special about it.
 - When an assistant runs into any issue, it saves a comment directly in the
   database by opening a link. It doesn't rely on the owner to pass it on.
   This option must stand out on the instructions page. The owner will often
